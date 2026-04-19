@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>妖怪おつかれ案内</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-stars"></div>
+
+  <div class="container">
+    <section id="story-screen" class="screen">
+      <div class="story-card">
+        <p class="story-sub">Yokai Reading</p>
+        <p id="story-text">今日もお疲れ様です</p>
+      </div>
+      <button id="next-btn" class="next-btn" aria-label="次へ">▼</button>
+    </section>
+
+    <section id="chat-screen" class="screen hidden">
+      <div class="chat-header">
+        <p class="story-sub">Yokai Reading</p>
+        <h1>妖怪案内所</h1>
+        <p>今夜の心に触れていたものを、そっと見つけていきましょう。</p>
+      </div>
+
+      <div id="chat-log" class="chat-log"></div>
+
+      <div class="input-area">
+        <textarea id="user-input" placeholder="今日あったことを、ここに静かに書いてください"></textarea>
+        <button id="send-btn">送信する</button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="screen hidden">
+      <div class="result-card">
+        <p class="story-sub">Fortune of Tonight</p>
+        <p class="result-label">今夜の妖怪</p>
+        <h2 id="yokai-name"></h2>
+
+        <div class="image-frame">
+          <img id="yokai-image" src="" alt="妖怪の画像">
+        </div>
+
+        <p id="yokai-description" class="result-text"></p>
+        <p id="yokai-message" class="result-message"></p>
+
+        <button id="restart-btn" class="restart-btn">もう一度占う</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
